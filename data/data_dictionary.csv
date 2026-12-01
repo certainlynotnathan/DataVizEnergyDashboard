@@ -1,0 +1,9 @@
+Field,DataType,Definition
+Country,Text,Country or economy name from WDI; limited to the eight selected Southeast Asian countries.
+CountryCode,Text,Three-letter World Bank country/economy code.
+Year,Whole number,Observation year; retained range is 2000 through 2021.
+Indicator,Text,Readable WDI indicator name.
+IndicatorCode,Text,World Bank WDI indicator identifier.
+Value,Decimal number,"Reported indicator value; missing source observations are omitted, not estimated."
+Unit,Text,"kg of oil equivalent per person, kWh per person, or percent, as defined by the indicator."
+Source,Text,Source collection: World Bank World Development Indicators. Indicator metadata cites IEA Energy Statistics Data Browser.
