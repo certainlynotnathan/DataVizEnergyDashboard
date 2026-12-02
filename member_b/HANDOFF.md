@@ -56,7 +56,7 @@ The `.twb` points to the CSV at an absolute path on the original laptop (`C:/Use
 | Fig8 Coverage | Grid of country × year × indicator; red = missing | ✅ Done |
 | Fig9 Public Rank | Ranked bar of renewable share, 2021, selected country in purple | ✅ Done |
 | Planner View (dashboard, 1200×1700) | Title + Select Country dropdown at top; Fig6 and Fig7 side by side; Fig8 below with a "How to read this" caveats box | ✅ Built, dropdown tested |
-| Dashboard 2 | Intended to become the Public View | ⬜ Was created empty and may not be in the saved file |
+| Public View (dashboard, 900×1600) | Headline, note, Fig9, Fig5, country dropdown | ✅ Built; needs phone layout |
 
 All five sheets have plain-language tooltips with units. Tooltip command buttons are turned off.
 
@@ -64,21 +64,12 @@ All five sheets have plain-language tooltips with units. Tooltip command buttons
 
 ### Step 5: Dashboards
 - [x] Planner View dashboard: layout, dropdown, title, caveats box, redundant legends removed
-- [~] **Public View dashboard = tab "Dashboard 2" (900x1150), partly built and saved.** Already in it: headline "Is our electricity getting cleaner?", Fig9 then Fig5 stacked, floating Select Country dropdown at top right, Highlight Group legend removed, a floating note at the bottom. **Still to fix:**
-  - [ ] Delete the empty right-hand "Vertical Container" (Layout tab -> Item hierarchy; select it, Delete). It leaves charts using only ~60% of the width.
-  - [ ] The floating note at y=1100 overlaps the bottom of Fig5. Move it to the top under the title or shrink Fig5.
-  - [ ] Set the Select Country dropdown back to Philippines (it currently shows Cambodia).
-  - [ ] Fig9 title has a double space ("share  of").
-  - [ ] Rename tab to "Public View"; then add the Phone layout.
-  Original checklist for this dashboard:
-  - [ ] Plain-language headline title, e.g. "Is our electricity getting cleaner?"
-  - [ ] Fig9 Public Rank first, then Fig5 Renewable Slope
-  - [ ] Show the Select Country parameter control, labeled "Pick your country"
-  - [ ] One-line note: "Electricity only, not all energy use. Source: World Bank WDI (IEA)."
-  - [ ] Add a **Phone** device layout (Dashboard pane → Device Preview → Phone): Fig9 on top, Fig5 below, large text
+- [x] **Public View dashboard = tab "Public View" (900x1600).** Headline "Is our electricity getting cleaner?", electricity-only note under it, Fig9 then Fig5, floating Select Country dropdown (Philippines). Empty column removed; Fig5 overlapping labels dragged apart (re-check them if the size changes).
+- [ ] Optional: label the dropdown "Pick your country"
+- [ ] Add a **Phone** device layout (Dashboard pane -> Device Preview -> Phone): Fig9 on top, Fig5 below, large text
 - [ ] Optional: a cover or nav dashboard with two buttons, "For planners" and "For the public"
 - [ ] Planner View: rename Fig8's legend title "AGG(Data Status)" to "Data status"
-- [ ] Check Fig5's tooltip on the dashboard. It was edited, but the hover preview didn't appear when tested.
+- [x] Fig5's tooltip confirmed working on the dashboard
 
 ### Small polish (optional)
 - [ ] Fig7: show which end is 2021 (e.g. a dot on the 2021 end); move the Indonesia label to its line
