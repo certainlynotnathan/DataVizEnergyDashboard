@@ -64,7 +64,13 @@ All five sheets have plain-language tooltips with units. Tooltip command buttons
 
 ### Step 5: Dashboards
 - [x] Planner View dashboard: layout, dropdown, title, caveats box, redundant legends removed
-- [ ] **Public View dashboard.** Create it, or rename "Dashboard 2" if it survived the save:
+- [~] **Public View dashboard = tab "Dashboard 2" (900x1150), partly built and saved.** Already in it: headline "Is our electricity getting cleaner?", Fig9 then Fig5 stacked, floating Select Country dropdown at top right, Highlight Group legend removed, a floating note at the bottom. **Still to fix:**
+  - [ ] Delete the empty right-hand "Vertical Container" (Layout tab -> Item hierarchy; select it, Delete). It leaves charts using only ~60% of the width.
+  - [ ] The floating note at y=1100 overlaps the bottom of Fig5. Move it to the top under the title or shrink Fig5.
+  - [ ] Set the Select Country dropdown back to Philippines (it currently shows Cambodia).
+  - [ ] Fig9 title has a double space ("share  of").
+  - [ ] Rename tab to "Public View"; then add the Phone layout.
+  Original checklist for this dashboard:
   - [ ] Plain-language headline title, e.g. "Is our electricity getting cleaner?"
   - [ ] Fig9 Public Rank first, then Fig5 Renewable Slope
   - [ ] Show the Select Country parameter control, labeled "Pick your country"
