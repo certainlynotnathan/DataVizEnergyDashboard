@@ -26,8 +26,8 @@
   <datasources>
     <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
       <aliases enabled='yes' />
-      <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-        <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+      <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+        <calculation class='tableau' formula='&quot;Philippines&quot;' />
         <members>
           <member value='&quot;Brunei Darussalam&quot;' />
           <member value='&quot;Cambodia&quot;' />
@@ -293,8 +293,8 @@
         <field-sort-custom-order field='Multiple Values' />
       </field-sort-info>
       <datasource-dependencies datasource='Parameters'>
-        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-          <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+          <calculation class='tableau' formula='&quot;Philippines&quot;' />
         </column>
       </datasource-dependencies>
       <object-graph>
@@ -548,8 +548,8 @@
             <datasource name='Parameters' />
           </datasources>
           <datasource-dependencies datasource='Parameters'>
-            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-              <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+              <calculation class='tableau' formula='&quot;Philippines&quot;' />
             </column>
           </datasource-dependencies>
           <datasource-dependencies datasource='federated.1xfmh3k0cvfkox1dyi2gm192pzee'>
@@ -667,8 +667,8 @@
             <datasource name='Parameters' />
           </datasources>
           <datasource-dependencies datasource='Parameters'>
-            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-              <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+              <calculation class='tableau' formula='&quot;Philippines&quot;' />
             </column>
           </datasource-dependencies>
           <datasource-dependencies datasource='federated.1xfmh3k0cvfkox1dyi2gm192pzee'>
@@ -875,7 +875,7 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true'><![CDATA[How <[Parameters].[Parameter 1311721502347268]> compares: share  of electricity from renewable sources, 2021]]></run>
+            <run bold='true'><![CDATA[How <[Parameters].[Parameter 1311721502347268]> compares: share of electricity from renewable sources, 2021]]></run>
             <run>Æ&#10;</run>
             <run fontsize='11'>Cambodia and Lao PDR now get more than half their electricity from renewables; Brunei gets almost none. Pick your country on the right.</run>
           </formatted-text>
@@ -893,8 +893,8 @@
             <datasource name='Parameters' />
           </datasources>
           <datasource-dependencies datasource='Parameters'>
-            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-              <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+            <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+              <calculation class='tableau' formula='&quot;Philippines&quot;' />
             </column>
           </datasource-dependencies>
           <datasource-dependencies datasource='federated.1xfmh3k0cvfkox1dyi2gm192pzee'>
@@ -969,7 +969,7 @@
     </worksheet>
   </worksheets>
   <dashboards>
-    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+    <dashboard enable-sort-zone-taborder='true' name='Public View'>
       <layout-options>
         <title>
           <formatted-text>
@@ -983,8 +983,8 @@
         <datasource name='Parameters' />
       </datasources>
       <datasource-dependencies datasource='Parameters'>
-        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-          <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+          <calculation class='tableau' formula='&quot;Philippines&quot;' />
           <members>
             <member value='&quot;Brunei Darussalam&quot;' />
             <member value='&quot;Cambodia&quot;' />
@@ -1134,8 +1134,8 @@
         <datasource name='Parameters' />
       </datasources>
       <datasource-dependencies datasource='Parameters'>
-        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Cambodia&quot;'>
-          <calculation class='tableau' formula='&quot;Cambodia&quot;' />
+        <column caption='Select Country' datatype='string' name='[Parameter 1311721502347268]' param-domain-type='list' role='measure' type='nominal' value='&quot;Philippines&quot;'>
+          <calculation class='tableau' formula='&quot;Philippines&quot;' />
           <members>
             <member value='&quot;Brunei Darussalam&quot;' />
             <member value='&quot;Cambodia&quot;' />
@@ -1337,7 +1337,7 @@ Source: World Bank WDI (IEA Energy Statistics), 2000–2021.</run>
       <active id='10' />
       <simple-id uuid='{075D6313-7BD0-47BF-AEB7-6AE43BCBB80E}' />
     </window>
-    <window class='dashboard' maximized='true' name='Dashboard 2'>
+    <window class='dashboard' maximized='true' name='Public View'>
       <viewpoints>
         <viewpoint name='Fig5 Renewable Slope'>
           <zoom type='entire-view' />
@@ -1481,7 +1481,7 @@ Source: World Bank WDI (IEA Energy Statistics), 2000–2021.</run>
     </window>
   </windows>
   <thumbnails>
-    <thumbnail height='192' name='Dashboard 2' width='192'>
+    <thumbnail height='192' name='Public View' width='192'>
       iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
       AAAgAElEQVR4nOydeXhc1ZXgf/Ve7VUqSSVVaZcsed+xjQHHrCGGsIRsELJ0h+5090yHdGYm
       PdOdSTLdnZ5OJp2lISt0uiEQVhPAbGa3MeB9tyVrs2RJpb1Kte9Vb7nzh2yDsUkILlsC1e/7
